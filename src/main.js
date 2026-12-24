@@ -41,11 +41,11 @@ form.addEventListener('submit', (event) => {
 
     makeOrder(duration, shouldResolve)
         .then((delay) => {
-            row.textContent = `✅ ${drinkType} · готове · 2000 ms`;
+            row.textContent = `✅ ${drinkType} · готове · ${duration} ms`;
             row.classList = 'row-ok';
         })
         .catch((delay) => {
-            row.textContent = `❌ ${drinkType} · скасовано · 2000 ms`;
+            row.textContent = `❌ ${drinkType} · скасовано · ${duration} ms`;
             row.classList = 'row-err';
         })
         .finally(() => {
